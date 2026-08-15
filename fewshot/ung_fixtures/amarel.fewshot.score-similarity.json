@@ -1,0 +1,32 @@
+[
+ {
+  "expect": {
+   "score": 0.75
+  },
+  "inputs": {
+   "a": "the quick brown fox",
+   "b": "the quick red fox"
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "score": 1.0
+  },
+  "inputs": {
+   "a": "identical words here",
+   "b": "identical words here"
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "score": 0.0
+  },
+  "inputs": {
+   "a": "alpha beta",
+   "b": "gamma delta"
+  },
+  "parameters": {}
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "expect": {
+   "selected": [
+    {
+     "input": "2 + 2",
+     "output": "4",
+     "text": "2 + 2 = 4 addition"
+    },
+    {
+     "input": "10 - 3",
+     "output": "7",
+     "text": "10 - 3 = 7 subtraction"
+    }
+   ]
+  },
+  "inputs": {
+   "pool": [
+    {
+     "input": "2 + 2",
+     "output": "4",
+     "text": "2 + 2 = 4 addition"
+    },
+    {
+     "input": "10 - 3",
+     "output": "7",
+     "text": "10 - 3 = 7 subtraction"
+    },
+    {
+     "input": "4 * 5",
+     "output": "20",
+     "text": "4 * 5 = 20 multiplication"
+    }
+   ],
+   "query": "what is 6 + 9 addition"
+  },
+  "parameters": {
+   "k": 2
+  }
+ },
+ {
+  "expect": {
+   "selected": [
+    {
+     "input": "reset password",
+     "output": "Use the reset link.",
+     "text": "how do I reset my password account login"
+    },
+    {
+     "input": "reset my password",
+     "output": "Use the reset link.",
+     "text": "how do I reset my password account login help"
+    }
+   ]
+  },
+  "inputs": {
+   "pool": [
+    {
+     "input": "reset password",
+     "output": "Use the reset link.",
+     "text": "how do I reset my password account login"
+    },
+    {
+     "input": "reset my password",
+     "output": "Use the reset link.",
+     "text": "how do I reset my password account login help"
+    },
+    {
+     "input": "billing",
+     "output": "Open billing settings.",
+     "text": "how do I change my billing plan invoice"
+    }
+   ],
+   "query": "reset my password please"
+  },
+  "parameters": {
+   "k": 2
+  }
+ },
+ {
+  "expect": {
+   "selected": [
+    {
+     "input": "reset password",
+     "output": "Use the reset link.",
+     "text": "how do I reset my password account login"
+    },
+    {
+     "input": "billing",
+     "output": "Open billing settings.",
+     "text": "how do I change my billing plan invoice"
+    }
+   ]
+  },
+  "inputs": {
+   "pool": [
+    {
+     "input": "reset password",
+     "output": "Use the reset link.",
+     "text": "how do I reset my password account login"
+    },
+    {
+     "input": "reset my password",
+     "output": "Use the reset link.",
+     "text": "how do I reset my password account login help"
+    },
+    {
+     "input": "billing",
+     "output": "Open billing settings.",
+     "text": "how do I change my billing plan invoice"
+    }
+   ],
+   "query": "reset my password please"
+  },
+  "parameters": {
+   "k": 2,
+   "lambda_": 0.5,
+   "mmr": true
+  }
+ },
+ {
+  "expect": {
+   "selected": [
+    {
+     "input": "4 * 5",
+     "output": "20",
+     "text": "4 * 5 = 20 multiplication"
+    }
+   ]
+  },
+  "inputs": {
+   "pool": [
+    {
+     "input": "2 + 2",
+     "output": "4",
+     "text": "2 + 2 = 4 addition"
+    },
+    {
+     "input": "10 - 3",
+     "output": "7",
+     "text": "10 - 3 = 7 subtraction"
+    },
+    {
+     "input": "4 * 5",
+     "output": "20",
+     "text": "4 * 5 = 20 multiplication"
+    }
+   ],
+   "query": "multiplication of numbers"
+  },
+  "parameters": {
+   "budget": 8
+  }
+ }
+]

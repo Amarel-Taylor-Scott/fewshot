@@ -1,0 +1,40 @@
+[
+ {
+  "expect": {
+   "text": "Input: 2 + 2\nOutput: 4\n\nInput: 10 - 3\nOutput: 7"
+  },
+  "inputs": {
+   "examples": [
+    {
+     "input": "2 + 2",
+     "output": "4",
+     "text": "2 + 2 = 4 addition"
+    },
+    {
+     "input": "10 - 3",
+     "output": "7",
+     "text": "10 - 3 = 7 subtraction"
+    }
+   ]
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "text": "Q: billing\nA: Open billing settings."
+  },
+  "inputs": {
+   "examples": [
+    {
+     "input": "billing",
+     "output": "Open billing settings.",
+     "text": "how do I change my billing plan invoice"
+    }
+   ]
+  },
+  "parameters": {
+   "sep": "\n---\n",
+   "template": "Q: {input}\nA: {output}"
+  }
+ }
+]
